@@ -1,0 +1,420 @@
+/*** 
+
+====================================================================
+   contact-section-h1
+====================================================================
+
+***/
+.contact-section {
+  .inner-container {
+    max-width: 1840px;
+    margin: 0 auto;
+    position: relative;
+    padding: 346px 0 120px;
+    background: linear-gradient(180deg, #212621 36%, #42990E 100%);
+    border-radius: 40px;
+    @include media-breakpoint-down(lg){
+      padding: 300px 0 80px;
+    }
+    .offer-column {
+      @include media-breakpoint-down(xl){
+        display: flex;
+        gap: 24px;
+      }
+      @include media-breakpoint-down(sm){
+        display: block;
+      }
+    }
+    .bg-shape {
+      top: auto;
+      bottom: 0;
+      height: 497px;
+    }
+  }
+  .form-column {
+    .inner-column {
+      background-color: rgba(var(--theme-color-white-rgb), .06);
+      border: 1px solid rgba(var(--theme-color-white-rgb), .1);
+      backdrop-filter: blur(20px);
+      padding: 60px 80px 57px;
+      border-radius: 34px;
+      @media (max-width: 1399.98px) {
+        padding: 50px;
+      }
+      @include media-breakpoint-down(sm){
+        padding: 30px 20px;
+      }
+    }
+    .contact-form {
+      background-color: transparent;
+      box-shadow: none;
+      padding: 0;
+      h6 {
+       color: var(--theme-color-white);
+       margin-bottom: 12px;
+      }
+      .nice-select {
+        border-color: rgba(var(--theme-color-white-rgb), .5);
+        border-radius: 10px;
+        background-color: var(--theme-color-white);
+        color: var(--headings-color);
+        height: 60px;
+        line-height: 60px;
+        font-size: 16px;
+        font-weight: 500;
+        width: 100%;
+        padding: 0 30px;
+        &::before {
+          content: "";
+          background-image: url(../images/icons/angle-down-arrow.svg);
+          width: 10px;
+          height: 5px;
+          top: calc(50% - 2.5px);
+          right: 22px;
+        }
+      }
+      .form-group {
+        margin-bottom: 8px;
+      }
+      .range-slider2 {
+        text-align: right;
+        h6 {
+          text-align: left;
+        }
+        .ui-slider-horizontal {
+          height: 8px;
+          border: none;
+          background-color: var(--theme-color-white);
+          border-radius: 5px;
+          .ui-slider-range {
+            background-color: var(--theme-color2);
+          }
+          .ui-state-default {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background-color: var(--theme-color-white);
+            border: 4px solid var(--theme-color2);
+            cursor: pointer;
+          }
+        }
+        .property-output {
+          color: var(--theme-color-white);
+          font-size: 16px;
+          font-weight: 600;
+          display: inline-block;
+          margin-top: 8px;
+        }
+      }
+      .bottom-box {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 24px;
+        @include media-breakpoint-down(sm){
+          flex-direction: column-reverse;
+          align-items: start;
+          gap: 20px;
+          margin-top: 15px;
+        }
+        .price-box {
+          text-align: right;
+          @include media-breakpoint-down(sm){
+            text-align: left;
+          }
+          .price {
+            color: var(--theme-color-white);
+            margin-bottom: 15px;
+          }
+          .price-title {
+            color: var(--theme-color-white);
+            margin-bottom: 0;
+          }
+        }
+      }
+    }
+  }
+  .offer-box {
+      @include media-breakpoint-down(xl){
+        width: 50%;
+      }
+      @include media-breakpoint-down(sm){
+        width: 100%;
+      }
+    .inner-box {
+      background: linear-gradient(90deg, rgba(255, 255, 255, 0.15) 0%, rgba(0, 0, 0, 0.15) 74.95%);
+      border: 1px solid rgba(var(--theme-color-white-rgb), 0.1);
+      border-radius: 34px;
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      @include media-breakpoint-down(md){
+        flex-direction: column;
+        margin-bottom: 20px;
+        align-items: normal;
+      }
+      .image {
+        border-radius: 14px;
+        overflow: hidden;
+        max-width: 243px;
+        @include media-breakpoint-down(sm){
+          max-width: none;
+          width: 100%;
+          height: 200px;
+        }
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        }
+      }
+      .content {
+        .icon {
+          margin-bottom: 13px;
+        }
+        .sub-title {
+          color: var(--theme-color2);
+          margin-bottom: 11px;
+        }
+        .title {
+          color: var(--theme-color-white);
+          font-size: 40px;
+          margin-bottom: 0;
+        }
+      }
+    }
+  }
+  .offer-box2 {
+      @include media-breakpoint-down(xl){
+        width: 50%;
+      }
+      @include media-breakpoint-down(sm){
+        width: 100%;
+      }
+    .inner-box {
+      border: 1px solid rgba(var(--theme-color-white-rgb), .1);
+      backdrop-filter: blur(20px);
+      background: rgba(var(--theme-color-white-rgb), .06);
+      text-align: center;
+      padding-bottom: 23px;
+      border-radius: 34px;
+      margin-top: 30px;
+      position: relative;
+      @include media-breakpoint-down(xl){
+        margin-top: 0;
+        margin-bottom: 40px;
+      }
+      @include media-breakpoint-down(sm){
+        overflow: hidden;
+      }
+      &:before {
+        background: linear-gradient(180deg, #212621 55.48%, #42990E 100%);
+        content: '';
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        width: 100%;
+        height: 383px;
+        clip-path: polygon(0% 80%, 90% 0%, 100% 0%, 100% 100%, 100% 100%, 0% 100%);
+        border-radius: 34px;
+      }
+      .image {
+        position: relative;
+      }
+    }
+  }
+}
+
+/*** 
+
+====================================================================
+   contact-section-h2
+====================================================================
+
+***/
+.contact-section-layout2 {
+  .inner-container {
+    max-width: 1840px;
+    margin: 0 auto;
+    position: relative;
+    padding: 120px 15px;
+    border-radius: 40px;
+    overflow: hidden;
+    @include media-breakpoint-down(lg){
+      padding: 80px 15px;
+    }
+    .bg-image {
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+  }
+  .outer-box {
+    max-width: 1406px;
+    margin: 0 auto;
+    position: relative;
+    border-radius: 40px;
+    background: linear-gradient(90deg, #E8F5D3 49.16%, #F6F8F3 100%);
+    padding: 10px 86px 10px 10px;
+    display: flex;
+    align-items: center;
+    @media (max-width: 1399.98px) {
+      padding: 20px;
+    }
+    @include media-breakpoint-down(xl){
+      padding: 30px 20px;
+      max-width: 100%;
+    }
+    .image-box {
+      position: relative;
+      @include media-breakpoint-down(xl){
+        display: none;
+      }
+      .image {
+        width: 100%;
+        height: 100%;
+        mask-image: url(../images/resource/contact2-mask.png);
+        mask-size: contain;
+        mask-position: center center;
+        mask-repeat: no-repeat;
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        }
+      }
+      .title-box {
+        background-color: rgba(var(--theme-color-white-rgb), 0.1);
+        backdrop-filter: blur(131px);
+        border-radius: 30px;
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        max-width: 628px;
+        padding: 37px 30px 40px 59px;
+        @media (max-width: 1399.98px) {
+          max-width: 470px;
+          padding: 30px
+        }
+        .title {
+          color: var(--theme-color-white);
+          margin-bottom: 16px;
+        }
+        .sub-title {
+          color: var(--theme-color-white);
+          background-color: rgba(var(--theme-color-white-rgb), .08);
+          margin-bottom: 0;
+          border-radius: 38px;
+          display: inline-block;
+          padding: 7px 20px;
+        }
+      }
+    }
+  }
+  .contact-form {
+    background-color: transparent;
+    box-shadow: none;
+    padding: 0;
+    max-width: 601px;
+    margin: 0 0 0 auto;
+    @include media-breakpoint-down(xl){
+      max-width: 100%;
+      margin: auto;
+      width: 100%;
+    }
+    h6 {
+     color: var(--headings-color);
+     margin-bottom: 12px;
+    }
+    .nice-select {
+      border-color: rgba(var(--theme-color-white-rgb), .5);
+      border-radius: 10px;
+      background-color: var(--theme-color-white);
+      color: var(--headings-color);
+      height: 60px;
+      line-height: 60px;
+      font-size: 16px;
+      font-weight: 500;
+      width: 100%;
+      padding: 0 30px;
+      &::before {
+        content: "";
+        background-image: url(../images/icons/angle-down-arrow.svg);
+        width: 10px;
+        height: 5px;
+        top: calc(50% - 2.5px);
+        right: 22px;
+      }
+    }
+    .form-group {
+      margin-bottom: 8px;
+    }
+    .range-slider2 {
+      text-align: right;
+      h6 {
+        text-align: left;
+      }
+      .ui-slider-horizontal {
+        height: 8px;
+        border: none;
+        background-color: var(--theme-color-white);
+        border-radius: 5px;
+        .ui-slider-range {
+          background-color: var(--theme-color2);
+        }
+        .ui-state-default {
+          width: 20px;
+          height: 20px;
+          border-radius: 50%;
+          background-color: var(--theme-color-white);
+          border: 4px solid var(--theme-color2);
+          cursor: pointer;
+        }
+      }
+      .property-output {
+        color: var(--headings-color);
+        font-size: 16px;
+        font-weight: 600;
+        display: inline-block;
+        margin-top: 8px;
+      }
+      .price-display {
+        position: absolute;
+        right: -85px;
+        top: 25px;
+        input{
+          background-color: inherit;
+        }
+      }
+    }
+    .bottom-box {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 50px;
+      @include media-breakpoint-down(sm){
+        flex-direction: column-reverse;
+        align-items: start;
+        gap: 20px;
+        margin-top: 15px;
+      }
+      .price-box {
+        text-align: right;
+        @include media-breakpoint-down(sm){
+          text-align: left;
+        }
+        .price {
+          color: var(--theme-color2);
+          margin-bottom: 15px;
+        }
+        .price-title {
+          color: var(--headings-color);
+          margin-bottom: 0;
+        }
+      }
+    }
+  }
+}

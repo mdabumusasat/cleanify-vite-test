@@ -1,0 +1,148 @@
+/***
+
+====================================================================
+   cta-section-h1
+====================================================================
+
+***/
+
+.cta-section {
+   .outer-box {
+      position: relative;
+      background-color: #E8F5D3;
+      border-radius: 40px;
+      margin-bottom: -226px;
+      z-index: 1;
+      @include media-breakpoint-down(lg){
+         overflow: hidden;
+      }
+      &:before {
+         position: absolute;
+         content: '';
+         background-image: url(../images/icons/card1-2.png);
+         width: 854px;
+         height: 100%;
+         top: 0;
+         left: 0;
+         border-radius: 40px 0 0 40px;
+      }
+   }
+   .content-column {
+      .inner-column {
+         position: relative;
+         padding: 86px 77px 100px;
+         @include media-breakpoint-down(sm){
+            padding: 30px 20px 30px;
+         }
+         .title {
+            max-width: 525px;
+            color: var(--theme-color1-text-color);
+            margin-bottom: 30px;
+            @include media-breakpoint-down(sm){
+               margin-bottom: 20px;
+               font-size: 22px;
+            }
+         }
+         .shape-2 {
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            pointer-events: none;
+            @include media-breakpoint-down(sm){
+               display: none;
+            }
+         }
+      }
+   }
+   .image-column {
+      .inner-column {
+         position: relative;
+         margin-left: -179px;
+         @include media-breakpoint-down(lg){
+            display: none;
+         }
+         .image {
+            position: absolute;
+            top: -48px;
+            right: 50px;
+         }
+         .shape-1 {
+            position: absolute;
+            right: 0;
+            top: 0;
+            pointer-events: none;
+         }
+      }
+   }
+}
+
+/***
+
+====================================================================
+   rating-section-layout2
+====================================================================
+
+***/
+.rating-section-layout2 {
+   padding: 120px 0;
+   @include media-breakpoint-down(lg){
+      padding: 80px 0;
+   }
+   .outer-box {
+      display: flex;
+      justify-content: space-between;
+      border-top: 1px solid #2126211A;
+      border-bottom: 1px solid #2126211A;
+      padding: 59px 0 50px;
+      @include media-breakpoint-down(xl){
+         flex-direction: column;
+      }
+   }
+   .rating-title {
+      max-width: 360px;
+      line-height: 40px;
+      margin-bottom: 0;
+      @include media-breakpoint-down(xl){
+         margin-bottom: 25px;
+      }
+      span {
+         color: var(--theme-color1);
+      }
+   }
+   .rating-outer {
+      display: flex;
+      gap: 80px;
+      @include media-breakpoint-down(xl){
+         gap: 40px;
+         flex-wrap: wrap;
+      }
+   }
+   .rating-box {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      &:hover {
+         .icon {
+            img,i {
+               transform: scaleX(-1);
+            }
+         }
+      }
+      .icon {
+         background-color: var(--theme-color-lighter);
+         min-width: 60px;
+         min-height: 60px;
+         line-height: 60px;
+         border-radius: 60%;
+         text-align: center;
+         img,i {
+            @include transition(all 300ms ease);
+         }
+      }
+      .content {
+         .title {
+            margin-bottom: 10px;
+         }
+      }
+   }
+}

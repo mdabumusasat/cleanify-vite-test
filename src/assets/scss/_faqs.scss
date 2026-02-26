@@ -1,0 +1,111 @@
+/*** 
+
+====================================================================
+    FAQ's Section
+====================================================================
+
+***/
+.faqs-section {
+    padding: 120px 0;
+    position: relative;
+    @include media-breakpoint-down(lg){
+      padding: 80px 0;
+    }
+    .accordion {
+      .acc-btn {
+        .number {
+          width: 6px;
+          height: 6px;
+          border-radius: 50%;
+          background-color: var(--theme-color2);
+          position: relative;
+          display: inline-block;
+          top: -4px;
+          margin-right: 8px;
+        }
+      }
+    }
+    .accordion-box{
+      .acc-content{
+        overflow: hidden;
+      }
+    } 
+}
+.faqs-box {
+  .inner-box {
+    position: relative;
+    padding: 50px 15px 0;
+    background: var(--gradient-7);
+    text-align: center;
+    border-radius: 30px;
+    margin-right: 46px;
+    @include media-breakpoint-down(xl){
+      margin-bottom: 50px;
+      margin-right: 0;
+    }
+    .image {
+      margin-top: 42px;
+    }
+  }
+}
+
+.faqs-section-layout2 {
+  .outer-box {
+    background: linear-gradient(180deg, #212621 41.92%, #42990E 115.91%);
+    padding: 120px 0;
+    position: relative;
+    border-radius: 40px;
+    max-width: 1840px;
+    margin: 0 auto;
+    @include media-breakpoint-down(lg){
+      padding: 80px 0;
+    }
+  }
+  .sec-title {
+    margin-bottom: 68px;
+    @include media-breakpoint-down(lg){
+      margin-bottom: 30px;
+    }
+  }
+  .image-column {
+    .inner-column {
+      margin-left: 30px;
+      border-radius: 30px;
+      overflow: hidden;
+      position: relative;
+      @include media-breakpoint-down(xl){
+        margin-left: 0;
+        margin-top: 40px;
+        height: 100%;
+      }
+      @include media-breakpoint-down(lg){
+        height: 400px;
+      }
+      .image {
+        width: 100%;
+        height: 100%;
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        }
+      }
+    }
+    .bottom-box {
+      max-width: 341px;
+      margin: 0 0 0 auto;
+      text-align: right;
+      background-color: var(--theme-color1);
+      border-radius: 30px;
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      padding: 36px 38px 40px 15px;
+      .title {
+        color: var(--theme-color-white);
+        margin-bottom: 15px;
+      }
+      .theme-btn {}
+    }
+  }
+}

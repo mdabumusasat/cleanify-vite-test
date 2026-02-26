@@ -1,0 +1,46 @@
+/*** 
+
+====================================================================
+Funfact Block
+====================================================================
+
+***/
+.funfact-block {
+	.inner-box {
+		.count-box {
+			color: var(--theme-color-white);
+			font-size: 60px;
+			font-weight: 600;
+			line-height: 1;
+		}
+		.count-title {
+			color: rgba(var(--theme-color-white-rgb), .6);
+			line-height: 30px;
+			margin-bottom: 0;
+	    margin-top: 19px;
+		}
+	}
+}
+
+/*** 
+
+====================================================================
+Funfact Block Two
+====================================================================
+
+***/
+.funfact-block-two {
+	.inner-box {
+		.count-box {
+			color: var(--theme-color1);
+			font-size: 80px;
+			font-weight: 700;
+			line-height: 1;
+		}
+		.count-title {
+			max-width: 150px;
+			margin-bottom: 0;
+	    margin-top: 6px;
+		}
+	}
+}

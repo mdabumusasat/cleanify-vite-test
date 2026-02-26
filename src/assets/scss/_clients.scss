@@ -1,0 +1,69 @@
+/***
+
+====================================================================
+    Clients Section
+====================================================================
+
+***/
+.clients-section {
+  border-bottom: 1px solid rgba(var(--theme-color1-rgb), .1);
+  .swiper-horizontal {
+    padding: 0;
+  }
+  .swiper-wrapper {
+    align-items: center;
+  }
+  &.style-two {
+    border-top: 1px solid rgba(var(--theme-color1-rgb), .1);
+  }
+}
+.client-block {
+  .inner-box {
+    border-right: 1px solid rgba(var(--theme-color1-rgb), .1);
+    padding: 35px 0;
+    &:hover {
+      .image-box {
+        .image {
+          img{
+            &:nth-child(1) {
+              transform: translatex(0) scalex(1);
+              opacity: 1;
+              filter: blur(0);
+            }
+            &:nth-child(2) {
+              transform: translatex(-50%) scalex(2);
+              opacity: 0;
+              filter: blur(10px);
+            }
+          }
+        }
+      }
+    }
+    .image-box {
+      .image {
+        margin-bottom: 0;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        img {
+          background-size: cover;
+          transition: 0.5s;
+          cursor: pointer;
+          &:nth-child(1){
+            transform: translatex(50%) scalex(2);
+            opacity: 0;
+            filter: blur(10px);
+          }
+          &:nth-child(2){
+            position: absolute;
+            top: 0;
+            left: 50%;
+            object-fit: cover;
+            transform: translateX(-50%);
+          }
+        }
+      }
+    }
+  }
+}

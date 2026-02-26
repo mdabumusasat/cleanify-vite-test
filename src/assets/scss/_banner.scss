@@ -1,0 +1,261 @@
+/*** 
+
+====================================================================
+    Banner Section
+====================================================================
+
+***/
+.banner-section {
+  position: relative;
+  overflow: hidden;
+  &:before {
+    content: '';
+    position: absolute;
+    background: var(--gradient-3);
+    width: 100%;
+    height: 100%;
+    left: 0;
+    bottom: 0;
+
+  }
+  .content-box {
+    padding: 247px 0 145px;
+    position: relative;
+    z-index: 1;
+    @include media-breakpoint-down(lg){
+      text-align: center;
+    }
+  }
+  .title {
+    font-size: 140px;
+    font-weight: 700;
+    line-height: 150px;
+    letter-spacing: -8px;
+    max-width: 944px;
+    margin-bottom: 27px;
+    @media (max-width: 1399.98px) {
+      font-size: 110px;
+      line-height: 130px;
+    }
+    @include media-breakpoint-down(lg){
+      font-size: 100px;
+      line-height: 130px;
+    }
+    @include media-breakpoint-down(md){
+      font-size: 80px;
+      line-height: 90px;
+    }
+    @include media-breakpoint-down(sm){
+      font-size: 46px;
+      line-height: 1.1;
+      letter-spacing: normal;
+    }
+    span {
+      color: #F6F8F3;
+    }
+  }
+  .bottom-box {
+    max-width: 495px;
+    margin-left: 112px;
+    @media (max-width: 1399.98px) {
+      margin-left: 60px;
+    }
+    @include media-breakpoint-down(lg){
+      margin: 0 auto;
+    }
+    .text {
+      color: #F6F8F3;
+      font-weight: 500;
+      margin-bottom: 35px;
+    }
+  }
+  .bg-shape {
+    position: absolute;
+    top: -50px;
+    left: 0;
+    pointer-events: none;
+  }
+  .bg-shape2 {
+    position: absolute;
+    left: 0;
+    bottom: -15px;
+    pointer-events: none;    
+    @media (max-width: 1799.98px) {
+      display: none;
+    }
+  }
+  .bg-shape3 {
+    position: absolute;
+    left: 67px;
+    bottom: 455px;
+  }
+  .hero-thumb {
+    position: absolute;
+    right: -10px;
+    bottom: 0;
+    @media (max-width: 1399.98px) {
+      max-width: 700px;
+    }
+    @include media-breakpoint-down(xl){
+      display: none;
+    }
+    .image1 {
+      position: relative;
+      z-index: 1;
+      @media (max-width: 1799.98px) {
+        z-index: 0;
+      }
+      img {
+        @include transition(all 500ms ease);
+      }
+      &:hover {
+        img {
+          transform: scale(1.03);
+        }
+      }
+    }
+    .shape1 {
+      position: absolute;
+      top: 30px;
+      right: 65px;
+      pointer-events: none;
+      @media (max-width: 1799.98px) {
+        display: none;
+      }
+    }
+    .bubble-shape1 {
+      position: absolute;
+      left: -50px;
+      bottom: 300px;
+      z-index: 1;
+      @media (max-width: 1799.98px) {
+        display: none;
+      }
+    }
+    .bubble-shape2 {
+      position: absolute;
+      left: 0;
+      bottom: 200px;
+      @media (max-width: 1799.98px) {
+        display: none;
+      }
+    }
+  }
+}
+
+/*** 
+
+====================================================================
+    Banner Section Layout 2
+====================================================================
+
+***/
+.banner-section-layout2 {
+  margin-top: 20px;
+  .inner-container {
+    max-width: 1840px;
+    margin: 0 auto;
+    position: relative;
+    overflow: hidden;
+    border-radius: 30px;
+    .shape-one {
+      position: absolute;
+      bottom: 120px;
+      right: 400px;
+      pointer-events: none;
+    }
+    .shape-two {
+      position: absolute;
+      bottom: 47px;
+      right: 73px;
+      pointer-events: none;
+    }
+  }
+  .bg-image {
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    &:before {
+      content: '';
+      position: absolute;
+      background: var(--gradient-10);
+      width: 100%;
+      height: 100%;
+      left: 0;
+      bottom: 0;
+
+    }
+  }
+  .content-box {
+    padding: 371px 15px 98px 116px;
+    position: relative;
+    z-index: 1;
+    @include media-breakpoint-down(xl){
+      padding: 200px 15px 100px 50px;
+    }
+    @include media-breakpoint-down(sm){
+      padding: 150px 15px 100px 20px;
+    }
+  }
+  .title {
+    color: var(--theme-color-white);
+    font-size: 100px;
+    font-weight: 800;
+    line-height: 118px;
+    letter-spacing: -6px;
+    max-width: 965px;
+    margin-bottom: 46px;
+    @include media-breakpoint-down(xl){
+      line-height: 100px;
+      font-size: 80px;
+    }
+    @include media-breakpoint-down(lg){
+      line-height: 83px;
+      font-size: 67px;
+      letter-spacing: normal;
+    }
+    @include media-breakpoint-down(sm){
+      line-height: 60px;
+    font-size: 42px;
+    }
+  }
+  .bottom-box {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 44px;
+  }
+  .features-btn-box {
+    display: flex;
+    align-items: center;
+    border-radius: 17px;
+    border: 1px solid rgba(var(--theme-color-white-rgb), 0.1);
+    display: inline-block;
+  }
+  .features-btn {
+    color: var(--theme-color-white);
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: transparent;
+    border-radius: 17px;
+    backdrop-filter: blur(131px);
+    padding: 40px 38px 38px 30px;
+    @include media-breakpoint-down(xl){
+      padding: 25px;
+    }
+    @include media-breakpoint-down(sm){
+      padding: 19px;
+      font-size: 16px;
+    }
+    &.active,
+    &:hover {
+      background-color: rgba(var(--theme-color-white-rgb), 0.1);
+    }
+  }
+}

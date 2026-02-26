@@ -1,0 +1,196 @@
+/*** 
+
+====================================================================
+    why-choose-us-section
+====================================================================
+
+***/
+.why-choose-us-section {
+  .outer-box {
+    padding: 120px 0;
+    background: var(--gradient-6);
+    position: relative;
+    max-width: 1870px;
+    margin: 0 auto;
+    border-radius: 30px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    @include media-breakpoint-down(lg){
+      padding: 80px 0;
+    }
+    .bg-shape {
+      pointer-events: none;
+      img {
+        width: 100%;
+        height: 100%;
+      }
+    }
+    .shape1 {
+      position: absolute;
+      left: 110px;
+      bottom: 255px;
+      pointer-events: none;
+    }
+    .shape2 {
+      position: absolute;
+      left: 105px;
+      bottom: 160px;
+      pointer-events: none;
+    }
+    .shape3 {
+      position: absolute;
+      top: 81px;
+      right: 208px;
+      pointer-events: none;
+    }
+    .shape4 {
+      position: absolute;
+      top: 126px;
+      right: 92px;
+      pointer-events: none;
+    }
+  }
+  .image-column {
+    .inner-column {
+      border-radius: 40px;
+      overflow: hidden;
+      margin-left: 59px;
+      position: relative;
+      @include media-breakpoint-down(xl){
+        margin-left: 0;
+        margin-top: 30px;
+        height: 500px;
+      }
+      .shape {}
+      &:before {
+        position: absolute;
+        content: '';
+        right: 0;
+        width: 513px;
+        height: 255px;
+        bottom: 0;
+        background-color: rgba(0, 0, 0, 0.02);
+        backdrop-filter: blur(30px);
+        border-radius: 40px;
+        @include media-breakpoint-down(xl){
+          width: 100%;
+        }
+      }
+      .image {
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        }
+      }
+    }
+    .bottom-box {
+      position: absolute;
+      bottom: 30px;
+      display: flex;
+      align-items: center;
+      width: 100%;
+      justify-content: space-between;
+      padding: 0 30px;
+      @include media-breakpoint-down(xl){
+        justify-content: normal;
+        gap: 20px;
+      }
+      @include media-breakpoint-down(sm){
+        flex-direction: column-reverse;
+      }
+      .text2 {
+        font-size: 22px;
+        line-height: 39.6px;
+        font-weight: 600;
+        color: var(--theme-color-dark);
+        display: inline-block;
+        background-color: var(--theme-color3);
+        border-radius: 28px;
+        padding: 34px 30px 38px;
+        max-width: 238px;
+        @include media-breakpoint-down(sm){
+          font-size: 18px;
+          line-height: 1.5;
+          padding: 20px 15px 20px;
+          max-width: 100%;
+        }
+      }
+    }
+  }
+}
+
+/*** 
+
+====================================================================
+    why-choose-us-layout2
+====================================================================
+
+***/
+.why-choose-us-layout2 {
+  padding: 120px 0;
+  position: relative;
+  @include media-breakpoint-down(lg){
+    padding: 80px 0;
+  }
+  .bg-shape {
+    pointer-events: none;
+    z-index: -1;
+  }
+   .sec-title {
+    margin-bottom: 50px;
+    @include media-breakpoint-down(lg){
+      margin-bottom: 30px;
+    }
+    .text {
+       border-bottom: 1px solid rgba(var(--theme-color1-rgb), 0.1);
+       padding-bottom: 20px;
+    }
+   }
+   .service-box-layout2 {
+    .image2 {
+      border-radius: 30px;
+      overflow: hidden;
+      img {
+        object-fit: cover;
+      }
+    }
+    .inner-box {
+      margin-bottom: 24px;
+    }
+   }
+   .experience-box {
+    .inner-box {
+      @include media-breakpoint-down(md){
+        margin: 15px 0 40px;
+      }
+      .image {
+        mask-image: url(../images/resource/why-choose2-max.png);
+        mask-size: contain;
+        mask-position: center center;
+        mask-repeat: no-repeat;
+        width: 218px;
+        margin-bottom: 50px;
+        @include media-breakpoint-down(md){
+          margin-bottom: 25px;
+        }
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        }
+      }
+      .experience {
+        .count-box {
+          margin-bottom: 8px;
+          font-size: 60px;
+          font-weight: 700;
+          letter-spacing: -5px;
+        }
+        .title {
+          margin-bottom: 0;
+        }
+      }
+    }
+   }
+}
